@@ -1,0 +1,7 @@
+1
+prime 2
+class 6
+output 1
+generators {a,g}
+relators {a^4,(g)^2,(g*a)^2,(a^-1*g^-1*a*g)^2};
+0

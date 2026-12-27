@@ -1,0 +1,5 @@
+class 1: order 3^2, order of a 3, [a^3,g] = 1: true
+class 2: order 3^3, order of a 3, [a^3,g] = 1: true
+class 3: order 3^4, order of a 9, [a^3,g] = 1: true
+class 4: order 3^4, order of a 9, [a^3,g] = 1: true
+The 3-quotient is complete: every finite 3-quotient has order dividing 3^4.

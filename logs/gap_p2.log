@@ -1,0 +1,4 @@
+class 1: order 2^2, order of a 2, [a^2,g] = 1: true
+class 2: order 2^3, order of a 4, [a^2,g] = 1: true
+class 3: order 2^3, order of a 4, [a^2,g] = 1: true
+The 2-quotient is complete: every finite 2-quotient has order dividing 2^3.

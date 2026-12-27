@@ -1,0 +1,19 @@
+ANU p-Quotient Program Version 1.9 running with workspace 10000000 on vm
+Thu Dec 24 08:45:24 UTC 2026
+
+Select option: 1 
+
+Lower exponent-3 central series for G
+
+Group: G to lower exponent-3 central class 1 has order 3^2
+
+Group: G to lower exponent-3 central class 2 has order 3^3
+
+Group: G to lower exponent-3 central class 3 has order 3^4
+
+Group completed. Lower exponent-3 central class = 3, Order = 3^4
+Computation of presentation took 0.00 seconds
+
+Select option: 0 
+Exiting from ANU p-Quotient Program
+Total user time in seconds is 0.00

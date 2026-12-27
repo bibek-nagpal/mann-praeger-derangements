@@ -1,0 +1,7 @@
+1
+prime 3
+class 6
+output 1
+generators {a,g}
+relators {a^9,(g)^3,(g*a)^3,(g*a^2)^3,(a^-1*g^-1*a*g)^3};
+0

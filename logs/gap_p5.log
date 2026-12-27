@@ -1,0 +1,15 @@
+class 1: order 5^2, order of a 5, [a^5,g] = 1: true
+class 2: order 5^3, order of a 5, [a^5,g] = 1: true
+class 3: order 5^5, order of a 5, [a^5,g] = 1: true
+class 4: order 5^8, order of a 5, [a^5,g] = 1: true
+class 5: order 5^11, order of a 25, [a^5,g] = 1: true
+class 6: order 5^15, order of a 25, [a^5,g] = 1: true
+class 7: order 5^19, order of a 25, [a^5,g] = 1: true
+class 8: order 5^23, order of a 25, [a^5,g] = 1: true
+class 9: order 5^29, order of a 25, [a^5,g] = 1: true
+class 10: order 5^32, order of a 25, [a^5,g] = 1: true
+class 11: order 5^34, order of a 25, [a^5,g] = 1: true
+class 12: order 5^35, order of a 25, [a^5,g] = 1: true
+class 13: order 5^35, order of a 25, [a^5,g] = 1: true
+The 5-quotient is complete: every finite 5-quotient has order dividing 5^35.
+Nilpotency class of the final quotient: 12

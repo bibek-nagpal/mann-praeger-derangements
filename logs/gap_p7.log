@@ -1,0 +1,10 @@
+class 1: order 7^2, order of a 7, [a^7,g] = 1: true
+class 2: order 7^3, order of a 7, [a^7,g] = 1: true
+class 3: order 7^5, order of a 7, [a^7,g] = 1: true
+class 4: order 7^8, order of a 7, [a^7,g] = 1: true
+class 5: order 7^14, order of a 7, [a^7,g] = 1: true
+class 6: order 7^23, order of a 7, [a^7,g] = 1: true
+class 7: order 7^36, order of a 49, [a^7,g] = 1: true
+class 8: order 7^59, order of a 49, [a^7,g] = 1: true
+class 9: order 7^95, order of a 49, [a^7,g] = 1: true
+class 10: order 7^156, order of a 49, [a^7,g] = 1: true

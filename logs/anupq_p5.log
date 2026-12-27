@@ -1,0 +1,37 @@
+ANU p-Quotient Program Version 1.9 running with workspace 10000000 on vm
+Thu Dec 24 08:45:24 UTC 2026
+
+Select option: 1 
+
+Lower exponent-5 central series for G
+
+Group: G to lower exponent-5 central class 1 has order 5^2
+
+Group: G to lower exponent-5 central class 2 has order 5^3
+
+Group: G to lower exponent-5 central class 3 has order 5^5
+
+Group: G to lower exponent-5 central class 4 has order 5^8
+
+Group: G to lower exponent-5 central class 5 has order 5^11
+
+Group: G to lower exponent-5 central class 6 has order 5^15
+
+Group: G to lower exponent-5 central class 7 has order 5^19
+
+Group: G to lower exponent-5 central class 8 has order 5^23
+
+Group: G to lower exponent-5 central class 9 has order 5^29
+
+Group: G to lower exponent-5 central class 10 has order 5^32
+
+Group: G to lower exponent-5 central class 11 has order 5^34
+
+Group: G to lower exponent-5 central class 12 has order 5^35
+
+Group completed. Lower exponent-5 central class = 12, Order = 5^35
+Computation of presentation took 0.18 seconds
+
+Select option: 0 
+Exiting from ANU p-Quotient Program
+Total user time in seconds is 0.18
